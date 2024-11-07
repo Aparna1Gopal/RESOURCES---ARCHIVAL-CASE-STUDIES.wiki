@@ -1,4 +1,4 @@
-# Welcome to the archived PROJECTS!
+# Welcome to the ARCHIVED PROJECTS!
 
 ## CASE STUDY - Lessons from Shoreline, Buffalo - New York, USA
 - Design research and Product research process for the redesign and adaptive reuse the Shoreline Apartments, Buffalo, New York, USA
