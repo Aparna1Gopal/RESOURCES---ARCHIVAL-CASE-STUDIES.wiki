@@ -13,4 +13,3 @@
 - [PRESS ‐ Shoreline Apartments](https://github.com/Aparna1Gopal/CASE-STUDIES-ARCHIVES/wiki/PRESS-%E2%80%90-Shoreline-Apartments)
 - [Other Archived Projects](https://github.com/Aparna1Gopal/CASE-STUDIES-ARCHIVES/wiki/Other-Archived-Projects)
 
-<img width="678" alt="Screenshot 2024-11-07 at 10 47 44 am" src="https://github.com/user-attachments/assets/197cd259-ef2b-4f75-b5ca-66da8756f2f4">
