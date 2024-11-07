@@ -7,6 +7,9 @@
   - Design Research
   - Product Research
   - Construction and Technology
+- This project & design was the recipient of several prestigious awards 
+  - 2015 NY Upstate APA Chapter: Planning Excellence Award for Outstanding Student Project 
+  - 2015 WNY APA- New York Upstate APA Chapter: Outstanding Student Project - Group project and study conducted for Norstar Development USA, L.P.
 
 ## EXPLORE DETAILS 
 - [CASE STUDY ‐ Lessons from Shoreline](https://github.com/Aparna1Gopal/CASE-STUDIES-ARCHIVES/wiki/CASE-STUDY-%E2%80%90-Lessons-from-Shoreline)
